@@ -9,6 +9,12 @@
 </p>
 <p align="center">Apple silicon (M1 or newer) · macOS 14 or later · 3.4 MB</p>
 
+<p align="center">
+  <a href="Docs/Almaty-Dropdown.png?raw=1"><img src="Docs/Almaty-Dropdown.png" width="29%" alt="AirBar dropdown in Almaty showing a neighborhood AQI estimate, a map preview and readings from three nearby sensors"></a>
+  <a href="Docs/Almaty-Map.png?raw=1"><img src="Docs/Almaty-Map.png" width="66%" alt="Full map of Almaty with 117 stations in view and color-coded AQI readings across the city"></a>
+</p>
+<p align="center"><em>Almaty, Kazakhstan · Click either screenshot to view it at full size.</em></p>
+
 ## Install
 
 This build is ad-hoc signed and **has not been notarized by Apple**. macOS may block it on first launch. Review [Apple’s guidance on opening downloaded apps](https://support.apple.com/en-us/102445) or [build from source](#build-and-verify).
